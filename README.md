@@ -5,33 +5,35 @@ Solutions for Advent of Code
 
 ## Setup
 
+Dependencies are managed with [uv](https://docs.astral.sh/uv/).
+
 ```bash
-source .venv/bin/activate
+uv sync
 ```
 
 ## Formatting
 
 ```bash
-python3 -m ruff format
+uv run ruff format
 ```
 
 ## Run
 
 ```bash
-python3 ./src/2025/day1.py
+uv run ./src/2025/day1.py
 # ... etc
 ```
 
 ## Unit tests
 
 ```bash
-python3 -m pytest
+uv run pytest
 ```
 
 ## Linting
 
 ```bash
-python3 -m ruff check --fix
+uv run ruff check --fix
 ```
 
 ## TODO
