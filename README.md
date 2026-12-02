@@ -1,5 +1,7 @@
-# advent-of-code-2025
-Solutions for Advent of Code 2025 - https://adventofcode.com/2025
+# advent-of-code
+Solutions for Advent of Code
+
+2025 - https://adventofcode.com/2025
 
 ## Setup
 
@@ -16,9 +18,8 @@ python3 -m ruff format
 ## Run
 
 ```bash
-python3 ./src/day1.py
-python3 ./src/day2.py
-python3 ./src/day3.py
+python3 ./src/2025/day1.py
+# ... etc
 ```
 
 ## Unit tests
