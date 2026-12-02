@@ -1,6 +1,6 @@
 import pytest
 from typing import List, Tuple
-from src.day3 import find_max_battery, find_max_joltage
+from src.y2025.day3 import find_max_battery, find_max_joltage
 
 
 @pytest.mark.parametrize(

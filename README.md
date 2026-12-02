@@ -20,7 +20,7 @@ uv run ruff format
 ## Run
 
 ```bash
-uv run ./src/2025/day1.py
+uv run ./src/y2025/day1.py
 # ... etc
 ```
 
