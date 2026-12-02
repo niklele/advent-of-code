@@ -1,4 +1,4 @@
-from src.day4 import check, ROLL, EMPTY
+from src.y2025.day4 import check, ROLL, EMPTY
 from typing import List
 import pytest
 

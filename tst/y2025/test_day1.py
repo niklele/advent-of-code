@@ -1,4 +1,4 @@
-from src.day1 import Safe
+from src.y2025.day1 import Safe
 
 
 class TestDay1:
